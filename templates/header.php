@@ -5,12 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
-
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-    <h1>Bienvenido a mi Hotel</h1>
-    <nav>
-        <a href="#">Inicio</a>
-        <a href="#">Final</a>
+
+
+<body class="bg-light">
+
+
+    <nav class="navbar navbar-expand navbar-dark bg-dark px-3">
+    <a class="navbar-brand" herf="index.php">Ayoub Hotel</a>
+    <div class="navbar-nav">
+        <a class="nav-link" href="#reservar">Reservar</a>
+        <a class="nav-link" href="#habitaciones">Habitaciones</a>
+        <a class="nav-link" href="#gestion">Gestión</a>
+    </div>
     </nav>
-    <button>Reserva</button>
+
+
+    <header class="bg-primary text-white text-center py-3">
+    <h1>Bienvenido a mi Hotel</h1>
+    <p class="lead">Reserva tu habitación en Menorca</p>
+    </header>
+    <img src="img/fondo.jpg" alt="Foto del hotel" class="img-fluid w-100"
+     style="height: 500px; object-fit: cover; object-position: top;">
+
+

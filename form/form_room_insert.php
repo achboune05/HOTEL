@@ -1,22 +1,20 @@
-
-<h2>Inserte una Habitación:</h2>
-
+<h2 class="mt-5 mb-3">Inserte una Habitación:</h2>
 
 <form action="" method="POST">
-<label>Numero de hotel: </label>
-<input type="number" name="hotel_id">
 
+    <label class="form-label">Numero de hotel:</label>
+    <input type="number" name="hotel_id" class="form-control mb-3">
 
-<label>Numero de habitacion:</label>
-<input type="text" name="room_number">
+    <label class="form-label">Numero de habitacion:</label>
+    <input type="text" name="room_number" class="form-control mb-3">
 
-<label>Tipo de habitacion:</label>
-<input type="text" name="type">
+    <label class="form-label">Tipo de habitacion:</label>
+    <input type="text" name="type" class="form-control mb-3">
 
-<label>Precio por noche</label>
-<input type="number" step="0,01" name="price_per_night">
+    <label class="form-label">Precio por noche:</label>
+    <input type="number" step="0.01" name="price_per_night" class="form-control mb-3">
 
-<input type="submit" name="insertar" value="insertar">
+    <input type="submit" name="insertar" value="insertar" class="btn btn-success">
 
 </form>
 

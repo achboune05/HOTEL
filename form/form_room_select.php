@@ -1,13 +1,24 @@
+<h2 class="mt-5 mb-3">Habitaciones</h2>
 
+<?php include 'db/db_room_select.php'; ?>
 
-
-<h2>Habitaciones</h2>
-
-<?php include 'db/db_room_select.php';   ?>
-
-
-<?php 
-    foreach($rooms as $room){
-        echo $room['room_id'].' - '.$room['room_number'].' - '.$room['type'].' - '.$room['price_per_night'].' €<br>';
-    }
-?>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Número</th>
+            <th>Tipo</th>
+            <th>Precio por noche</th>
+        </tr>
+    </thead>
+    <tbody>
+        <?php foreach($rooms as $room){ ?>
+            <tr>
+                <td><?php echo $room['room_id']; ?></td>
+                <td><?php echo $room['room_number']; ?></td>
+                <td><?php echo $room['type']; ?></td>
+                <td><?php echo $room['price_per_night']; ?> €</td>
+            </tr>
+        <?php } ?>
+    </tbody>
+</table>

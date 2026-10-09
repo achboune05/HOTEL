@@ -1,28 +1,22 @@
-
-<h2>Actualizar habitación</h2>
+<h2 class="mt-5 mb-3">Actualizar habitación</h2>
 
 <form action="" method="POST">
-<label>ID de la habitacion:</label>
-<input type="number" name="numero">
 
-<label>Nuevo tipo</label>
-<input type="text" name="tipo">
+    <label class="form-label">ID de la habitacion:</label>
+    <input type="number" name="numero" class="form-control mb-3">
 
-<label>Nuevo Precio por Noche:</label>
-<input type="number" name="precio">
+    <label class="form-label">Nuevo tipo:</label>
+    <input type="text" name="tipo" class="form-control mb-3">
 
+    <label class="form-label">Nuevo Precio por Noche:</label>
+    <input type="number" step="0.01" name="precio" class="form-control mb-3">
 
-<input type="submit" name="actualizar" value="actualizar">
+    <input type="submit" name="actualizar" value="actualizar" class="btn btn-warning">
 
 </form>
 
-
 <?php
-
 if(isset($_POST['actualizar'])){
     include 'db/db_room_update.php';
 }
-
-
-
 ?>

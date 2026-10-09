@@ -1,21 +1,16 @@
-<h2>Eliminar Habitacion</h2>
+<h2 class="mt-5 mb-3">Eliminar Habitacion</h2>
 
 <form action="" method="POST">
 
-<label>Numero habitación:</label>
-<input type="number" name="numero">
+    <label class="form-label">Numero habitación:</label>
+    <input type="number" name="numero" class="form-control mb-3">
 
+    <input type="submit" name="eliminar" value="eliminar" class="btn btn-danger">
 
-<input type="submit" name="eliminar" value="eliminar">
+</form>
 
 <?php
 if(isset($_POST['eliminar'])){
     include 'db/db_room_delete.php';
 }
 ?>
-
-
-</form>
-
-
-

@@ -30,15 +30,18 @@ print_r($customers);
 <?php include 'templates/header.php'; ?>
 
 
-<?php  include 'form/form_room_disponible.php'; ?>
-<?php include 'form/form_room_insert.php'; ?>
+<div class="container my-4" style="max-width: 600px;">
 
+    <?php include 'form/form_room_disponible.php'; ?>
+    <?php include 'form/form_room_book.php'; ?>
+    <?php include 'form/form_room_select.php'; ?>
+    <?php include 'form/form_room_insert.php'; ?>
+    <?php include 'form/form_room_update.php'; ?>
+    <?php include 'form/form_room_delete.php'; ?>
 
+</div>
 
-<?php include 'form/form_room_update.php'; ?>
-<?php include 'form/form_room_delete.php'; ?>
-
-
+<?php include 'form/form_room_book.php'; ?>
 
 
 
