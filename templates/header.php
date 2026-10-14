@@ -13,11 +13,11 @@
 
 
     <nav class="navbar navbar-expand navbar-dark bg-dark px-3">
-    <a class="navbar-brand" herf="index.php">Ayoub Hotel</a>
+    <a class="navbar-brand" href="index.php">Ayoub Hotel</a>
     <div class="navbar-nav">
-        <a class="nav-link" href="#reservar">Reservar</a>
-        <a class="nav-link" href="#habitaciones">Habitaciones</a>
-        <a class="nav-link" href="#gestion">Gestión</a>
+        <a class="nav-link" href="reservar.php">Reservar</a>
+        <a class="nav-link" href="habitaciones.php">Habitaciones</a>
+        <a class="nav-link" href="gestion.php">Gestión</a>
     </div>
     </nav>
 
