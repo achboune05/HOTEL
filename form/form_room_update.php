@@ -6,7 +6,11 @@
     <input type="number" name="numero" class="form-control mb-3">
 
     <label class="form-label">Nuevo tipo:</label>
-    <input type="text" name="tipo" class="form-control mb-3">
+    <select name="type" class="form-select mb-3">
+        <option value="individual">Individual</option>
+        <option value="doble">Doble</option>
+        <option value="suite">Suite</option>
+    </select>
 
     <label class="form-label">Nuevo Precio por Noche:</label>
     <input type="number" step="0.01" name="precio" class="form-control mb-3">

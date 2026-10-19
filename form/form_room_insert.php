@@ -9,7 +9,11 @@
     <input type="text" name="room_number" class="form-control mb-3">
 
     <label class="form-label">Tipo de habitacion:</label>
-    <input type="text" name="type" class="form-control mb-3">
+    <select name="type" class="form-select mb-3">
+        <option value="individual">Individual</option>
+        <option value="doble">Doble</option>
+        <option value="suite">Suite</option>
+    </select>
 
     <label class="form-label">Precio por noche:</label>
     <input type="number" step="0.01" name="price_per_night" class="form-control mb-3">

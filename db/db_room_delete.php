@@ -2,7 +2,7 @@
 
 $room_number= $_POST['numero'];
 
-$sql = "DELETE FROM rooms WHERE room_id=$room_number";
+$sql = "DELETE FROM 010_rooms WHERE room_id=$room_number";
 
 
 if(mysqli_query($conn,$sql)){
