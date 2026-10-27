@@ -1,5 +1,5 @@
-<?php include 'db/conn.php'; ?>
-
+<!-- conexion con la base de datos -->
+<?php include_once $_SERVER['DOCUMENT_ROOT'] . '/student010/hotel/db/config/conn.php' ?>
 
 
 <?php include 'templates/header.php'; ?>

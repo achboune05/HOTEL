@@ -9,7 +9,7 @@
     echo 'Reservas disponibles del '. $date_in . ' al '. $date_out;
     }
 
-    $sql= "SELECT * FROM rooms WHERE room_id NOT IN(SELECT room_id FROM reservations WHERE date_in<'$date_out' AND date_out>'$date_in')";
+    $sql= "SELECT * FROM 010_rooms WHERE room_id NOT IN(SELECT room_id FROM 010_reservations WHERE date_in<'$date_out' AND date_out>'$date_in')";
 
     $result= mysqli_query($conn,$sql);
     $libres= mysqli_fetch_all($result,MYSQLI_ASSOC);
