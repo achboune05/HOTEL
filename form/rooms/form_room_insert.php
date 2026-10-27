@@ -24,6 +24,6 @@
 
 <?php
 if (isset($_POST['insertar'])) {
-    include 'db/db_room_insert.php';
+    include 'db/rooms/db_room_insert.php';
 }
 ?>

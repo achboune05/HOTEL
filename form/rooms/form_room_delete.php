@@ -11,6 +11,6 @@
 
 <?php
 if(isset($_POST['eliminar'])){
-    include 'db/db_room_delete.php';
+    include 'db/rooms/db_room_delete.php';
 }
 ?>

@@ -21,6 +21,6 @@
 
 <?php
 if(isset($_POST['actualizar'])){
-    include 'db/db_room_update.php';
+    include 'db/rooms/db_room_update.php';
 }
 ?>

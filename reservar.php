@@ -5,9 +5,12 @@
 <?php include 'templates/header.php'; ?>
 
 <div class="container my-4" style="max-width: 600px">
-   
-    <?php include  'form/form_room_disponible.php' ?>
-     <?php include 'form/form_room_book.php' ?>
+    <!-- rooms -->
+    <?php include  'form/rooms/form_room_disponible.php' ?>
+    <?php include 'form/rooms/form_room_book.php' ?>
+
+    <!-- customer -->
+    <?php include 'form/customer/form_customer_insert.php'?>
 
 </div>
 

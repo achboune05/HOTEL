@@ -5,7 +5,7 @@
 <?php include 'db/functions/function_room.php'; ?>
 
 <div class="container my-4" style="max-width: 600px">
-    <?php include 'form/form_room_select.php'?>
+    <?php include 'form/rooms/form_room_select.php'?>
     <?php   ?> 
 
 </div>

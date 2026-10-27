@@ -20,6 +20,6 @@
 
 <?php
 if(isset($_POST['enviar'])){
-    include 'db/db_room_book.php';
+    include 'db/rooms/db_room_book.php';
 }
 ?>

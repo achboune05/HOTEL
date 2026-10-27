@@ -1,6 +1,6 @@
 <h2 class="mt-5 mb-3">Habitaciones</h2>
 
-<?php include 'db/db_room_select.php'; ?>
+<?php include 'db/rooms/db_room_select.php'; ?>
 
 <table class="table table-striped">
     <thead>

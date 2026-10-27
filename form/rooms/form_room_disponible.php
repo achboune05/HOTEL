@@ -15,7 +15,7 @@
 
 <?php
 if(isset($_GET['submit'])){
-    include 'db/db_room_disponible.php';
+    include 'db/rooms/db_room_disponible.php';
 ?>
 
 
