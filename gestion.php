@@ -9,6 +9,8 @@
     <?php include 'form/rooms/form_room_delete.php' ?>
     <?php include 'form/rooms/form_room_select.php' ?>
     <?php include 'form/rooms/form_room_insert.php' ?>
+
+    <?php include 'form/customer/form_customer_delete.php' ?>
     
 </div>
 

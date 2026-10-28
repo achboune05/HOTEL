@@ -6,12 +6,12 @@
 
 <div class="container my-4" style="max-width: 600px">
     <!-- rooms -->
-    <?php include  'form/rooms/form_room_disponible.php' ?>
-    <?php include 'form/rooms/form_room_book.php' ?>
+    <?php include  'form/rooms/form_room_disponible.php'; ?>
+    <?php include 'form/rooms/form_room_book.php'; ?>
 
     <!-- customer -->
-    <?php include 'form/customer/form_customer_insert.php'?>
-
+    <?php include 'form/customer/form_customer_insert.php';?>
+    <?php include 'form/customer/form_customer_select.php';?>
 </div>
 
 
