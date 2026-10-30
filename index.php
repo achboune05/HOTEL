@@ -1,40 +1,56 @@
 <?php
+session_start();
+include_once $_SERVER['DOCUMENT_ROOT'] . '/student010/hotel/db/config/conn.php';
+include 'templates/css.php';
 
-// Connect to database 
-
-
- //check connection 
-
- 
-//make query & get result 
-
-
+if (isset($_SESSION['user'])) {
+    include 'templates/header.php';
 
 
 ?>
 
-<!DOCTYPE html>
-<html>
+    <!DOCTYPE html>
+    <html>
 
-
-
-<?php include 'templates/header.php'; ?>
-
-
-<div class="container text-center my-5">
-
-    <a href="reservar.php" class="btn btn-primary">Reservar</a>
-    <a href="habitaciones.php" class="btn btn-primary">Habitaciones</a>
-    <a href="gestion.php" class="btn btn-primary">Gestion</a>
-
-</div>
+    <!-- temporal -->
 
 
 
 
-<?php include 'templates/footer.php'; ?>
+    <!-- temporal !!  -->
 
-</html>
+
+
+    <div class="container text-center my-5">
+
+        <a href="reservar.php" class="btn btn-primary">Reservar</a>
+        <a href="habitaciones.php" class="btn btn-primary">Habitaciones</a>
+        <a href="gestion.php" class="btn btn-primary">Gestion</a>
+        <?php if (isset($_SESSION['user'])) { ?>
+            <p>Hola <?php echo $_SESSION['user']; ?></p>
+        <?php } else { ?>
+            <p><?php echo 'HOLA visitante' ?></p>
+        <?php } ?>
+
+    </div>
+
+
+
+
+    <?php include 'templates/footer.php'; ?>
+
+    </html>
+
+
+<?php
+
+} else {
+    include 'form/form_register.php';
+    include 'form/form_login.php';
+}
+
+?>
+
 
 <!-- //1. recoge los datos del from 
 //2. Comprobar si la habitacion esta libxml_get_errors
