@@ -14,25 +14,29 @@
 
 
 <?php
-if(isset($_GET['submit'])){
+if (isset($_GET['submit'])) {
     include 'db/rooms/db_room_disponible.php';
 ?>
 
 
-    <div class="row mt-3">
-        <?php foreach($libres as $libre){ ?>
+    <div class="row mt-1">
+        <?php foreach ($libres as $libre) { ?>
             <div class="col-md-4 mb-4">
-                <div class="card h-100">
+                <div class="card h-10">
                     <img src="img/<?php echo $libre['type']; ?>.jpg" class="card-img-top" style="height:200px; object-fit:cover">
-                        <div class="card-body">
-                            <h5 class="card-title">Habitacion:<?php echo $libre['room_number']; ?></h5>
-                            <p class="card-text">Tipo:<?php echo $libre['type']; ?></p>
-                            <p class="card-text fw-bold"><?php echo $libre['price_per_night']; ?> €/ noche</p>
-                            <span class="badge bg-success">Disponible</span>
+                    <div class="card-body">
+                        <h5 class="card-title">Habitacion:<?php echo $libre['room_number']; ?></h5>
+                        <p class="card-text">Tipo:<?php echo $libre['type']; ?></p>
+                        <p class="card-text fw-bold"><?php echo $libre['price_per_night']; ?> €/ noche</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="badge bg-success">Disponibles</span>
+                            <button class="btn btn-primary">Reservar</button>
                         </div>
+
+                    </div>
                 </div>
             </div>
         <?php } ?>
     </div>
-    
+
 <?php } ?>

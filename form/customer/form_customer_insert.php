@@ -1,4 +1,4 @@
-<h1 class="mt-5 mb-3">Alta Cliente</h1>
+<h1 class="mt-5 mb-3">Cliente Alta</h1>
 
 <form action="" method="POST">
 

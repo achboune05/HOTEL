@@ -1,6 +1,9 @@
 <!-- conexion con la base de datos -->
 
-<?php include_once $_SERVER['DOCUMENT_ROOT'] . '/student010/hotel/db/config/conn.php' ?>
+<?php
+session_start();
+include_once $_SERVER['DOCUMENT_ROOT'] . '/student010/hotel/db/config/conn.php';
+?>
 <?php  include 'templates/header.php' ?>
 <?php include 'db/functions/function_room.php'; ?>
 

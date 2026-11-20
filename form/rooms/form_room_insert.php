@@ -1,6 +1,6 @@
 <h2 class="mt-5 mb-3">Inserte una Habitación:</h2>
 
-<form action="" method="POST">
+<form action="" method="POST" enctype="multipart/form-data">
 
     <label class="form-label">Numero de hotel:</label>
     <input type="number" name="hotel_id" class="form-control mb-3">
@@ -17,6 +17,10 @@
 
     <label class="form-label">Precio por noche:</label>
     <input type="number" step="0.01" name="price_per_night" class="form-control mb-3">
+
+    <label class="form-label">Inserte una imagen:</label>
+    <input type="file" name="image_room" id="image_room">
+
 
     <input type="submit" name="insertar" value="insertar" class="btn btn-success">
 

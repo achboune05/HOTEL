@@ -1,4 +1,9 @@
-<?php include_once $_SERVER['DOCUMENT_ROOT'] . '/student010/hotel/db/config/conn.php' ?>
+<?php
+session_start();
+include_once $_SERVER['DOCUMENT_ROOT'] . '/student010/hotel/db/config/conn.php';
+include_once 'db/functions/function_alert.php';
+include_once 'db/functions/function_validate.php';
+?>
 <?php include 'templates/header.php' ?>
 
 
@@ -11,6 +16,7 @@
     <?php include 'form/rooms/form_room_insert.php' ?>
 
     <?php include 'form/customer/form_customer_delete.php' ?>
+    <?php include 'form/customer/form_customer_update.php' ?>
     
 </div>
 

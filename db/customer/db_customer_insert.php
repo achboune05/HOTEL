@@ -11,7 +11,7 @@ $sql= "INSERT INTO `010_customer`(name,last_name,email,phone,city,dni)
         VALUES('$name','$last_name','$email','$phone','$city','$dni')";
 
 if(mysqli_query($conn,$sql)){
-    echo 'Cliente '.$name.'añadido exitosamente';
+    echo 'Cliente '.htmlspecialchars($name).'añadido exitosamente';
 }else{
     echo 'Error'. mysqli_error($conn);
 }

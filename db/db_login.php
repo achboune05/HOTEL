@@ -7,9 +7,19 @@ $sql = "SELECT * FROM `010_users` WHERE user= '$user_login' AND pass= '$pass_log
 
 $result = mysqli_query($conn, $sql);
 if (mysqli_num_rows($result) > 0) {
-    echo 'Login correcto';
-    header('Location: index.php');
     $_SESSION['user'] = $user_login;
+
+    $handel = fopen('logs/user_admin.txt', 'a');
+
+    fwrite($handel,'Usuario:'. $user_login . "\n");
+    fwrite($handel, 'Fecha:'.date('H:i:s'));
+    fclose($handel);
+
+
+
+
+    header('Location: index.php');
+    exit;
 } else {
     echo 'Lo siento pero el usuario: ' . $user_login . ' es incorrecto';
 }
