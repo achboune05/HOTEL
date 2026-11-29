@@ -1,10 +1,10 @@
+<footer class="bg-dark text-white text-center py-3 mt-auto">
 
-<footer class="bg-dark text-white text-center py-3 mt-5">
-    
 
-<p class="mb-0">Ayoub Hotel Menorca</p>
+    <p class="mb-0">Ayoub Hotel Menorca</p>
 </footer>
 
 
 </body>
+
 </html>

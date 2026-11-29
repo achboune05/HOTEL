@@ -8,7 +8,7 @@
 
 <?php include 'templates/header.php'; ?>
 
-<div class="container my-4" style="max-width: 90%">
+<div class="container my-4" style="max-width: 70%">
     <!-- rooms -->
     <?php include  'form/rooms/form_room_disponible.php'; ?>
     <?php include 'form/rooms/form_room_book.php'; ?>

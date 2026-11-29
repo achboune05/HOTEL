@@ -19,7 +19,7 @@ if(isset($_POST['insertar'])){
     $image_nombre= $_FILES['image_room']['name'];
     $image_tpm= $_FILES['image_room']['tmp_name'];
 
-    move_uploaded_file($image_tpm, 'uploads/' . $image_nombre);
+    move_uploaded_file($image_tpm, 'img/' . $image_nombre);
 }
 
 

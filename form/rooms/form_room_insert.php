@@ -13,6 +13,7 @@
         <option value="individual">Individual</option>
         <option value="doble">Doble</option>
         <option value="suite">Suite</option>
+        <option value="chalet">chalet</option>
     </select>
 
     <label class="form-label">Precio por noche:</label>

@@ -11,8 +11,8 @@ if (mysqli_num_rows($result) > 0) {
 
     $handel = fopen('logs/user_admin.txt', 'a');
 
-    fwrite($handel,'Usuario:'. $user_login . "\n");
-    fwrite($handel, 'Fecha:'.date('H:i:s'));
+    fwrite($handel, 'Usuario:' . $user_login . ' - EXITOSO - ' . date('d/m/y H:i:s') . "\n");
+
     fclose($handel);
 
 
@@ -21,5 +21,10 @@ if (mysqli_num_rows($result) > 0) {
     header('Location: index.php');
     exit;
 } else {
+
+    $handel= fopen('logs/user_admin.txt' ,'a');
+
+    fwrite($handel, 'Usuario: '. $user_login . '- FALLIDO -'. date('d/m/y H:i:s'). "\n");
+
     echo 'Lo siento pero el usuario: ' . $user_login . ' es incorrecto';
 }

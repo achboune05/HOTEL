@@ -3,10 +3,10 @@
 <form action="" method="GET">
 
     <label class="form-label">Fecha de entrada:</label>
-    <input type="date" name="date_in" class="form-control mb-3" required>
+    <input type="date" name="date_in" class="form-control mb-3" value="<?php echo $_GET['date_in'] ?? '' ?>" required>
 
     <label class="form-label">Fecha de salida:</label>
-    <input type="date" name="date_out" class="form-control mb-3" required>
+    <input type="date" name="date_out" class="form-control mb-3" value="<?php echo $_GET['date_out'] ?? '' ?>" required>
 
     <input type="submit" name="submit" value="Consultar" class="btn btn-primary">
 
@@ -27,10 +27,17 @@ if (isset($_GET['submit'])) {
                     <div class="card-body">
                         <h5 class="card-title">Habitacion:<?php echo $libre['room_number']; ?></h5>
                         <p class="card-text">Tipo:<?php echo $libre['type']; ?></p>
-                        <p class="card-text fw-bold"><?php echo $libre['price_per_night']; ?> €/ noche</p>
+                        <p class="card-text fw-bold"><?php echo $libre['price_per_night'] ?? ''; ?> €/ noche</p>
                         <div class="d-flex justify-content-between align-items-center">
                             <span class="badge bg-success">Disponibles</span>
-                            <button class="btn btn-primary">Reservar</button>
+                            <form action="reservar_confirmar.php" method="POST">
+                                <input type="hidden" name="price_per_night" value="<?php echo $libre['price_per_night']; ?>">
+                                <input type="hidden" name="type_room" value="<?php echo $libre['type']; ?>">
+                                <input type="hidden" name="room_number" value="<?php echo $libre['room_number']; ?>">
+                                <input type="hidden" name="date_in" value="<?php echo $_GET['date_in']; ?>">
+                                <input type="hidden" name="date_out" value="<?php echo $_GET['date_out']; ?>">
+                                <button class="btn btn-primary">Reservar</button>
+                            </form>
                         </div>
 
                     </div>

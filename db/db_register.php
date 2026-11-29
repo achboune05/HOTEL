@@ -22,7 +22,7 @@ if (mysqli_num_rows($result) > 0) {
     $sql_customer = "INSERT INTO `010_customer`(name,last_name,email,phone,city,dni)
                     VALUES('$name','$last_name','$email','$phone','$city','$dni')";
 
-    $result_customer= mysqli_query($conn,$sql_customer);
+        $result_customer= mysqli_query($conn,$sql_customer);
 
     if($result_customer){
         $customer_id = mysqli_insert_id($conn);

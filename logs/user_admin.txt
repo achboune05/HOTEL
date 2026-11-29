@@ -1,2 +1,8 @@
-Usuario:leiner
-Fecha:20:14:26
+Usuario:hotel - EXITOSO - 25/11/26 16:14:14
+Usuario:hotel - EXITOSO - 25/11/26 16:14:25
+Usuario: hotel1- FALLIDO -25/11/26 16:14:33
+Usuario:hotel - EXITOSO - 25/11/26 16:15:17
+Usuario: hotel- FALLIDO -26/11/26 18:54:42
+Usuario:leiner - EXITOSO - 26/11/26 18:55:13
+Usuario:hotel - EXITOSO - 27/11/26 16:40:36
+Usuario:hotel - EXITOSO - 27/11/26 16:40:46
