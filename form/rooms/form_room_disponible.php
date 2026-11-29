@@ -34,6 +34,7 @@ if (isset($_GET['submit'])) {
                                 <input type="hidden" name="price_per_night" value="<?php echo $libre['price_per_night']; ?>">
                                 <input type="hidden" name="type_room" value="<?php echo $libre['type']; ?>">
                                 <input type="hidden" name="room_number" value="<?php echo $libre['room_number']; ?>">
+                                <input type="hidden" name="room_id" value="<?php echo $libre['room_id']; ?>">
                                 <input type="hidden" name="date_in" value="<?php echo $_GET['date_in']; ?>">
                                 <input type="hidden" name="date_out" value="<?php echo $_GET['date_out']; ?>">
                                 <button class="btn btn-primary">Reservar</button>

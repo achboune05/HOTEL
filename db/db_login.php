@@ -7,8 +7,9 @@ $sql = "SELECT * FROM `010_users` WHERE user= '$user_login' AND pass= '$pass_log
 
 $result = mysqli_query($conn, $sql);
 if (mysqli_num_rows($result) > 0) {
+    $fila = mysqli_fetch_assoc($result);
     $_SESSION['user'] = $user_login;
-
+   $_SESSION['customer_id']=  $fila['customer_id'];
     $handel = fopen('logs/user_admin.txt', 'a');
 
     fwrite($handel, 'Usuario:' . $user_login . ' - EXITOSO - ' . date('d/m/y H:i:s') . "\n");

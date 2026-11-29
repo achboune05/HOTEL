@@ -6,3 +6,9 @@ Usuario: hotel- FALLIDO -26/11/26 18:54:42
 Usuario:leiner - EXITOSO - 26/11/26 18:55:13
 Usuario:hotel - EXITOSO - 27/11/26 16:40:36
 Usuario:hotel - EXITOSO - 27/11/26 16:40:46
+Usuario:hotel - EXITOSO - 29/11/26 19:55:54
+Usuario:hotel - EXITOSO - 29/11/26 21:12:18
+Usuario:hotel - EXITOSO - 29/11/26 21:13:23
+Usuario:hotel - EXITOSO - 29/11/26 21:13:43
+Usuario:hotel - EXITOSO - 29/11/26 21:14:32
+Usuario:hotel - EXITOSO - 29/11/26 21:14:35
