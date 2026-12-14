@@ -6,6 +6,7 @@
     if($date_out<=$date_in){
         echo 'La fecha de salida debe ser posterior a la de entrada';
     }else{
+        
     echo 'Reservas disponibles del '. $date_in . ' al '. $date_out;
     }
 

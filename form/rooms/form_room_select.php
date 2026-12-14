@@ -5,7 +5,8 @@
 <table class="table table-striped">
     <thead>
         <tr>
-            <th>ID</th>
+            <th>ID Room</th>
+            <th>ID Hotel</th>
             <th>Número</th>
             <th>Tipo</th>
             <th>Precio por noche</th>
@@ -15,6 +16,7 @@
         <?php foreach($rooms as $room){ ?>
             <tr>
                 <td><?php echo $room['room_id']; ?></td>
+                <td><?php echo $room['hotel_id']; ?></td>
                 <td><?php echo $room['room_number']; ?></td>
                 <td><?php echo $room['type']; ?></td>
                 <td><?php echo $room['price_per_night']; ?> €</td>

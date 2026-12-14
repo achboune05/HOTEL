@@ -44,7 +44,7 @@ $customer_id= $_SESSION['customer_id'];
                 <p class="text-muted mb-1"><?php echo 'Fechas del: ' . $date_in . ' hasta ' . $date_out ?></p>
                 <p class="mb-1">Cliente: <strong><?php echo $_SESSION['user']; ?></strong></p>
                 <p class="text-primary"><strong><?php echo 'Precio por noche: ' . $price_per_night ?></strong></p>
-                <form action="" method="POST">
+                <form action="confirmar_pago.php" method="POST">
                     <input type="hidden" name="room_id" value="<?php echo $room_id?>">
                     <input type="hidden" name="date_in" value="<?php echo $date_in?>">
                     <input type="hidden" name="date_out" value="<?php echo $date_out?>">
@@ -68,7 +68,7 @@ $customer_id= $_SESSION['customer_id'];
             <div class="card bg-white shadow-sm p-3">
                 <img src="img/<?php echo $myreservation['type']; ?>.jpg" class="card-img-top" style="height:200px; object-fit:cover">
                 <div class="card-body">
-                <h5 class="card-title text-capitalize"><?php echo $myreservation['type']; ?></h5>
+                <h5 class="card-title text-capitalize"><?php echo 'Habitación'.' '. $myreservation['type'].' número: '. $myreservation['room_number']  ; ?></h5>
                 <p class="card-muted mb-1">Del <?php echo $myreservation['date_in']; ?> al <?php echo $myreservation['date_out']; ?> </p>
                 <p class="text-primary fw-bold mb-0"><?php echo $myreservation['price_per_night']; ?> €/noche</p>  
                 </div>

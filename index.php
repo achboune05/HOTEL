@@ -23,8 +23,11 @@ if (isset($_SESSION['user'])) {
 
         <a href="reservar.php" class="btn btn-primary">Reservar</a>
         <a href="habitaciones.php" class="btn btn-primary">Habitaciones</a>
-        <a href="gestion.php" class="btn btn-primary">Gestion</a>
-       
+
+        <?php if ($_SESSION['rol'] == 'admin') { ?>
+            <a href="gestion.php" class="btn btn-primary">Gestion</a>
+        <?php } ?>
+
 
     </div>
 
@@ -39,18 +42,13 @@ if (isset($_SESSION['user'])) {
 
 } else {
 
-    if(isset($_GET['form']) && $_GET['form']=='login'){
+    if (isset($_GET['form']) && $_GET['form'] == 'login') {
         include 'form/form_login.php';
-    }else{
+    } else {
         include 'form/form_register.php';
     }
-
-
- 
 }
 
 include 'templates/footer.php';
 
 ?>
-
-

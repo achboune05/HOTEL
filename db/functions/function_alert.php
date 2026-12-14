@@ -2,5 +2,5 @@
 
 function alert($mensaje)
 {
-    echo '<div class="text-danger mb-3">' . $mensaje . '</div>';
+    echo '<div class="alert alert-danger text-center">' . $mensaje . '</div>';
 }

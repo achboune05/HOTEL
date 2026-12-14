@@ -1,6 +1,6 @@
 <?php
 
-$room_number= $_POST['numero'];
+$room_number= $_GET['numero'];
 
 $sql = "DELETE FROM 010_rooms WHERE room_id=$room_number";
 

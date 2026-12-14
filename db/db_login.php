@@ -10,6 +10,9 @@ if (mysqli_num_rows($result) > 0) {
     $fila = mysqli_fetch_assoc($result);
     $_SESSION['user'] = $user_login;
    $_SESSION['customer_id']=  $fila['customer_id'];
+
+   $_SESSION['rol'] = $fila['rol'];
+
     $handel = fopen('logs/user_admin.txt', 'a');
 
     fwrite($handel, 'Usuario:' . $user_login . ' - EXITOSO - ' . date('d/m/y H:i:s') . "\n");
